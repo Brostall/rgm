@@ -1,0 +1,48 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: rmg
+      POSTGRES_PASSWORD: rmg
+      POSTGRES_DB: rmg
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rmg -d rmg"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql+psycopg://rmg:rmg@db:5432/rmg
+      TIMEPAD_TOKEN: ${TIMEPAD_TOKEN:-}
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./app:/src/app
+      - ./data:/src/data
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+  collector:
+    build: .
+    environment:
+      DATABASE_URL: postgresql+psycopg://rmg:rmg@db:5432/rmg
+      TIMEPAD_TOKEN: ${TIMEPAD_TOKEN:-}
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./app:/src/app
+      - ./data:/src/data
+    command: python -m app.collect --source auto
+    profiles: ["collect"]
+
+volumes:
+  pgdata:

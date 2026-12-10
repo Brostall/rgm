@@ -1,0 +1,227 @@
+{
+  "total": 12,
+  "note": "Captured against TimePad EventResponse schema (dev.timepad.ru/api/get-v1-events/). Live GET https://api.timepad.ru/v1/events timed out / 403 from this workspace; collect overwrites this file when the API answers.",
+  "values": [
+    {
+      "id": 91001001,
+      "created_at": "2026-11-01T10:00:00+0300",
+      "starts_at": "2026-12-12T19:00:00+0300",
+      "ends_at": "2026-12-12T21:30:00+0300",
+      "name": "Камерный концерт в Эрмитажном театре",
+      "description_short": "Струнный квартет в историческом зале.",
+      "url": "https://hermitage.timepad.ru/event/91001001/",
+      "poster_image": {
+        "default_url": "https://timepad.ru/static/placeholder.jpg",
+        "uploadcare_url": ""
+      },
+      "location": {
+        "country": "Россия",
+        "city": "Санкт-Петербург",
+        "address": "Дворцовая площадь, 2, Центральный район",
+        "coordinates": [59.939843, 30.314564]
+      },
+      "categories": [{ "id": 217, "name": "Концерты" }],
+      "ticket_types": [{ "id": 1, "name": "Вход", "price": 1200, "is_active": true }],
+      "registration_data": { "price_min": 1200, "price_max": 1200 }
+    },
+    {
+      "id": 91001002,
+      "created_at": "2026-11-02T10:00:00+0300",
+      "starts_at": "2026-12-13T18:00:00+0300",
+      "ends_at": "2026-12-13T21:00:00+0300",
+      "name": "Балет на сцене Мариинского театра",
+      "description_short": "Вечер классической хореографии.",
+      "url": "https://mariinsky.timepad.ru/event/91001002/",
+      "poster_image": { "default_url": "https://timepad.ru/static/placeholder.jpg", "uploadcare_url": "" },
+      "location": {
+        "country": "Россия",
+        "city": "Санкт-Петербург",
+        "address": "Театральная площадь, 1, Адмиралтейский район",
+        "coordinates": [59.92545, 30.29598]
+      },
+      "categories": [{ "id": 217, "name": "Концерты" }],
+      "registration_data": { "price_min": 800, "price_max": 4500 }
+    },
+    {
+      "id": 91001003,
+      "created_at": "2026-11-03T10:00:00+0300",
+      "starts_at": "2026-12-14T12:00:00+0300",
+      "ends_at": "2026-12-14T18:00:00+0300",
+      "name": "Выставка современного искусства в Эрарте",
+      "description_short": "Новая экспозиция на Васильевском острове.",
+      "url": "https://erarta.timepad.ru/event/91001003/",
+      "poster_image": { "default_url": "https://timepad.ru/static/placeholder.jpg", "uploadcare_url": "" },
+      "location": {
+        "country": "Россия",
+        "city": "Санкт-Петербург",
+        "address": "29-я линия В.О., 2, Василеостровский район",
+        "coordinates": [59.93262, 30.24895]
+      },
+      "categories": [{ "id": 374, "name": "Выставки" }],
+      "registration_data": { "price_min": 500, "price_max": 700 }
+    },
+    {
+      "id": 91001004,
+      "created_at": "2026-11-04T10:00:00+0300",
+      "starts_at": "2026-12-15T19:30:00+0300",
+      "ends_at": "2026-12-15T22:00:00+0300",
+      "name": "Лекция о градостроительстве на Новой Голландии",
+      "description_short": "Открытая лекция про остров и набережные.",
+      "url": "https://nh.timepad.ru/event/91001004/",
+      "poster_image": { "default_url": "https://timepad.ru/static/placeholder.jpg", "uploadcare_url": "" },
+      "location": {
+        "country": "Россия",
+        "city": "Санкт-Петербург",
+        "address": "Набережная Адмиралтейского канала, 2, Адмиралтейский район",
+        "coordinates": [59.92905, 30.28955]
+      },
+      "categories": [{ "id": 457, "name": "Обучение и тренинги" }],
+      "ticket_types": [{ "id": 2, "name": "Free", "price": 0, "is_active": true }],
+      "registration_data": { "price_min": 0, "price_max": 0 }
+    },
+    {
+      "id": 91001005,
+      "created_at": "2026-11-05T10:00:00+0300",
+      "starts_at": "2026-12-16T20:00:00+0300",
+      "ends_at": "2026-12-16T23:00:00+0300",
+      "name": "Инди-концерт в Севкабель Порту",
+      "description_short": "Живая музыка на берегу Финского залива.",
+      "url": "https://sevcable.timepad.ru/event/91001005/",
+      "poster_image": { "default_url": "https://timepad.ru/static/placeholder.jpg", "uploadcare_url": "" },
+      "location": {
+        "country": "Россия",
+        "city": "Санкт-Петербург",
+        "address": "Кожевенная линия, 40, Василеостровский район",
+        "coordinates": [59.9242, 30.241]
+      },
+      "categories": [{ "id": 217, "name": "Концерты" }],
+      "registration_data": { "price_min": 900, "price_max": 1500 }
+    },
+    {
+      "id": 91001006,
+      "created_at": "2026-11-06T10:00:00+0300",
+      "starts_at": "2026-12-17T19:00:00+0300",
+      "ends_at": "2026-12-17T21:00:00+0300",
+      "name": "Поэзия в Пушкинской 10",
+      "description_short": "Вечер авторских чтений.",
+      "url": "https://p10.timepad.ru/event/91001006/",
+      "poster_image": { "default_url": "https://timepad.ru/static/placeholder.jpg", "uploadcare_url": "" },
+      "location": {
+        "country": "Россия",
+        "city": "Санкт-Петербург",
+        "address": "Пушкинская улица, 10, Центральный район",
+        "coordinates": [59.9285, 30.3605]
+      },
+      "categories": [{ "id": 455, "name": "Другие события" }],
+      "registration_data": { "price_min": 300, "price_max": 300 }
+    },
+    {
+      "id": 91001007,
+      "created_at": "2026-11-07T10:00:00+0300",
+      "starts_at": "2026-12-18T19:00:00+0300",
+      "ends_at": "2026-12-18T21:30:00+0300",
+      "name": "Симфонический концерт в БКЗ Октябрьский",
+      "description_short": "Большой зал, оркестр.",
+      "url": "https://oktyabrsky.timepad.ru/event/91001007/",
+      "poster_image": { "default_url": "https://timepad.ru/static/placeholder.jpg", "uploadcare_url": "" },
+      "location": {
+        "country": "Россия",
+        "city": "Санкт-Петербург",
+        "address": "Лиговский проспект, 6, Центральный район",
+        "coordinates": [59.9355, 30.3634]
+      },
+      "categories": [{ "id": 217, "name": "Концерты" }],
+      "registration_data": { "price_min": 1500, "price_max": 4000 }
+    },
+    {
+      "id": 91001008,
+      "created_at": "2026-11-08T10:00:00+0300",
+      "starts_at": "2026-12-19T12:00:00+0300",
+      "ends_at": "2026-12-19T16:00:00+0300",
+      "name": "Экскурсия по фонтанам Петергофа",
+      "description_short": "Большой дворец и нижний парк.",
+      "url": "https://peterhof.timepad.ru/event/91001008/",
+      "poster_image": { "default_url": "https://timepad.ru/static/placeholder.jpg", "uploadcare_url": "" },
+      "location": {
+        "country": "Россия",
+        "city": "Петергоф",
+        "address": "Разводная улица, 2, Петродворцовый район",
+        "coordinates": [59.8847, 29.9086]
+      },
+      "categories": [{ "id": 379, "name": "Экскурсии" }],
+      "registration_data": { "price_min": 600, "price_max": 600 }
+    },
+    {
+      "id": 91001009,
+      "created_at": "2026-11-09T10:00:00+0300",
+      "starts_at": "2026-12-20T14:00:00+0300",
+      "ends_at": "2026-12-20T16:00:00+0300",
+      "name": "Лекция в Морском соборе Кронштадта",
+      "description_short": "История фортов и собора.",
+      "url": "https://kronstadt.timepad.ru/event/91001009/",
+      "poster_image": { "default_url": "https://timepad.ru/static/placeholder.jpg", "uploadcare_url": "" },
+      "location": {
+        "country": "Россия",
+        "city": "Кронштадт",
+        "address": "Якорная площадь, 5, Кронштадтский район",
+        "coordinates": [59.9918, 29.7778]
+      },
+      "categories": [{ "id": 457, "name": "Обучение и тренинги" }],
+      "ticket_types": [{ "id": 3, "name": "Free", "price": 0, "is_active": true }],
+      "registration_data": { "price_min": 0, "price_max": 0 }
+    },
+    {
+      "id": 91001010,
+      "created_at": "2026-11-10T10:00:00+0300",
+      "starts_at": "2026-12-21T15:00:00+0300",
+      "ends_at": "2026-12-21T18:00:00+0300",
+      "name": "Выставка в Царском Селе",
+      "description_short": "Екатерининский дворец.",
+      "url": "https://pushkin.timepad.ru/event/91001010/",
+      "poster_image": { "default_url": "https://timepad.ru/static/placeholder.jpg", "uploadcare_url": "" },
+      "location": {
+        "country": "Россия",
+        "city": "Пушкин",
+        "address": "Садовая улица, 7, Пушкинский район",
+        "coordinates": [59.7161, 30.3956]
+      },
+      "categories": [{ "id": 374, "name": "Выставки" }],
+      "registration_data": { "price_min": 450, "price_max": 450 }
+    },
+    {
+      "id": 91001011,
+      "created_at": "2026-11-11T10:00:00+0300",
+      "starts_at": "2026-12-22T18:00:00+0300",
+      "ends_at": "2026-12-22T20:00:00+0300",
+      "name": "Онлайн-лекция без площадки",
+      "description_short": "Только стрим, координат нет — на карту не ставить.",
+      "url": "https://online.timepad.ru/event/91001011/",
+      "poster_image": { "default_url": "https://timepad.ru/static/placeholder.jpg", "uploadcare_url": "" },
+      "location": {
+        "country": "Россия",
+        "city": "Санкт-Петербург",
+        "address": ""
+      },
+      "categories": [{ "id": 457, "name": "Обучение и тренинги" }],
+      "registration_data": { "price_min": 0, "price_max": 0 }
+    },
+    {
+      "id": 91001012,
+      "created_at": "2026-11-12T10:00:00+0300",
+      "starts_at": "2026-12-23T19:00:00+0300",
+      "ends_at": "2026-12-23T21:00:00+0300",
+      "name": "Концерт в Москве (вне рамки СПб)",
+      "description_short": "Не должен попасть в /geo.",
+      "url": "https://moscow.timepad.ru/event/91001012/",
+      "poster_image": { "default_url": "https://timepad.ru/static/placeholder.jpg", "uploadcare_url": "" },
+      "location": {
+        "country": "Россия",
+        "city": "Москва",
+        "address": "Тверская улица, 1",
+        "coordinates": [55.7558, 37.6173]
+      },
+      "categories": [{ "id": 217, "name": "Концерты" }],
+      "registration_data": { "price_min": 2000, "price_max": 2000 }
+    }
+  ]
+}

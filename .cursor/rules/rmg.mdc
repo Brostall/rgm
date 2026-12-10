@@ -1,0 +1,20 @@
+---
+description: Курсовой проект rmg — стек, UI и запреты
+alwaysApply: true
+---
+
+# rmg — Ритм моего города
+
+Полный бриф: `AGENTS.md`. Роли: `.cursor/agents/`. Скиллы: `.cursor/skills/`. Отвечать на русском.
+
+Приоритет: красивый свой UI + рабочий функционал. Сроки не режут визуал.
+
+Стек: Python, FastAPI, PostgreSQL, Vite+React в `web/`, карта MapLibre. Не CRA, не Яндекс/Google карты, не Kubernetes, не «микросервисы».
+
+Источники: TimePad → seed.json → второй адаптер позже. Не парсить Яндекс.Афишу и Kassir.
+
+UI: тёмный неоновый HUD, веб-шрифты, без ассетов Cyberpunk 2077. Карта сразу MapLibre; Leaflet — запас.
+
+Порядок: Compose + /health + каркас web → TimePad/БД/REST → живые метки и фильтры → seed.
+
+Секреты в `.env`. Коммиты только по просьбе пользователя.
